@@ -1,0 +1,18 @@
+name: Puma with the empty Host fix
+on: workflow_dispatch
+permissions: {}
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    container: ruby:4.0.10-bookworm@sha256:12e5e38907dd5554d915fcb7aae188e622b27214988fe6a7d0046056cc80bfc5
+    steps:
+      - run: |
+          set -eu
+          git clone https://github.com/commitkin/demo-puma-excon.git producer
+          (cd producer && git checkout 1d3f05aefd914939cbba82ebb3d6c740f12d4d5b && git rev-parse HEAD && git diff HEAD^ HEAD && gem build puma.gemspec --output ../fixed.gem)
+          git clone https://github.com/commitkin/demo-excon-puma.git consumer
+          cd consumer
+          git checkout "$GITHUB_SHA"
+          git rev-parse HEAD
+          bundle install
+          bash replay.sh ../fixed.gem
