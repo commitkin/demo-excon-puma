@@ -1,0 +1,112 @@
+https://github.com/commitkin/demo-excon-puma/actions/runs/49120122612
+Consumer 050e6a8663121e973dd769d6bc3607878e151d5e
+ruby:4.0.10-bookworm@sha256:12e5e38907dd5554d915fcb7aae188e622b27214988fe6a7d0046056cc80bfc5
+bundle exec rake test
+
+Workflow excerpt (Actions timestamps removed)
+
+HEAD is now at 1d3f05a Apply production diff from Puma d09cb596 (#4152)
+1d3f05aefd914939cbba82ebb3d6c740f12d4d5b
+diff --git a/lib/puma/client_env.rb b/lib/puma/client_env.rb
+index 53ec402..85ca23d 100644
+--- a/lib/puma/client_env.rb
++++ b/lib/puma/client_env.rb
+@@ -20,12 +20,6 @@ module Puma
+         @env[HTTP_CONNECTION] = CLOSE
+         raise HttpParserError, "Missing Host header"
+       end
+-
+-      if @env[HTTP_HOST].empty?
+-        @error_status_code = 400
+-        @env[HTTP_CONNECTION] = CLOSE
+-        raise HttpParserError, "Invalid Host header"
+-      end
+     end
+ 
+     # Given a Hash +env+ for the request read from +client+, add
+  Successfully built RubyGem
+  Name: puma
+  Version: 8.0.2
+  File: fixed.gem
+Cloning into 'consumer'...
+Note: switching to '050e6a8663121e973dd769d6bc3607878e151d5e'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 050e6a8 Isolate six HTTP response and Host checks from upload races
+050e6a8663121e973dd769d6bc3607878e151d5e
+Bundler 4.0.20 is running, but your lockfile was generated with 4.1.2. Installing Bundler 4.1.2 and restarting using that version.
+Fetching gem metadata from https://rubygems.org/.
+Fetching bundler 4.1.2
+Installing bundler 4.1.2
+Fetching gem metadata from https://rubygems.org/..
+Fetching rake 13.4.2
+Installing rake 13.4.2
+Fetching minitest 6.1.0
+Fetching nio4r 2.7.5
+Fetching json 3.1.0
+Fetching prism 2.1.0 (x86_64-linux-gnu)
+Fetching puma 8.1.1
+Installing minitest 6.1.0
+Fetching rack 3.2.8
+Fetching rackup 2.3.1
+Installing json 3.1.0 with native extensions
+Installing nio4r 2.7.5 with native extensions
+Fetching webrick 1.9.2
+Installing rackup 2.3.1
+Installing rack 3.2.8
+Installing webrick 1.9.2
+Installing prism 2.1.0 (x86_64-linux-gnu)
+Installing puma 8.1.1 with native extensions
+Bundle complete! 10 Gemfile dependencies, 10 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+56927f63f5c8d7bff64657569ff445a87d89c470ae9641e8959548fd1bd07ddc  /__w/demo-excon-puma/demo-excon-puma/fixed.gem
+Resolving dependencies...
+Using puma 8.0.2 (was 8.1.1) from source at `/tmp/tmp.P3U38FjRUm/gems/puma-8.0.2` and installing its executables
+Bundle complete! 10 Gemfile dependencies, 10 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+Gems included by the bundle:
+  * drb (2.2.3)
+  * json (3.1.0)
+  * minitest (6.1.0)
+  * nio4r (2.7.5)
+  * prism (2.1.0)
+  * puma (8.0.2)
+  * rack (3.2.8)
+  * rackup (2.3.1)
+  * rake (13.4.2)
+  * webrick (1.9.2)
+Use `bundle info` to print more detailed information about a gem
+/usr/local/bin/ruby -Ilib test/basic_test.rb --name /BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/ --seed 1234
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]
+/tmp/tmp.P3U38FjRUm/gems/puma-8.0.2
+56927f63f5c8d7bff64657569ff445a87d89c470ae9641e8959548fd1bd07ddc
+Run options: --name "/BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/" --seed 1234
+
+# Running:
+
+......
+
+Finished in 0.041802s, 143.5340 runs/s, 334.9127 assertions/s.
+
+6 runs, 14 assertions, 0 failures, 0 errors, 0 skips

@@ -1,0 +1,175 @@
+https://github.com/commitkin/demo-excon-puma/actions/runs/49120177036
+Consumer 050e6a8663121e973dd769d6bc3607878e151d5e
+ruby:4.0.10-bookworm@sha256:12e5e38907dd5554d915fcb7aae188e622b27214988fe6a7d0046056cc80bfc5
+bundle exec rake test
+Commitkin check 151099452780 / execution 01a26fc1-7e76-7426-a8c5-842e4bd184fb
+Base 41cbf4a8a2637699ed7a29204200f7a1b500c1cf
+Head 551719a96459923eac1c794cdbf238bc4a3bd5e1
+Proposed merge 28d8aa761f20f3c21e4761e29ad452d57bc36418
+Order: base, proposed merge, proposed merge retry
+
+Workflow excerpt (Actions timestamps removed)
+
+COMMITKIN_BUNDLE {"installed":"c80a26b18b84c2cd8b72b4e2118f71bbef6796b6f4a27b97ac69f7fc517ed916","dependencies":"46817617537e1158452605d945319bfc421a20e2a344c64efbe8a89a44b46241","artifact":"c80a26b18b84c2cd8b72b4e2118f71bbef6796b6f4a27b97ac69f7fc517ed916"}
+COMMITKIN_TEST_START
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]
+/tmp/commitkin-gem-20261213-1-r0a2yb/gems/puma-8.0.2
+c80a26b18b84c2cd8b72b4e2118f71bbef6796b6f4a27b97ac69f7fc517ed916
+/usr/local/bin/ruby -Ilib test/basic_test.rb --name /BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/ --seed 1234
+Run options: --name "/BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/" --seed 1234
+
+# Running:
+
+......
+
+Finished in 0.033803s, 177.5006 runs/s, 414.1681 assertions/s.
+
+6 runs, 14 assertions, 0 failures, 0 errors, 0 skips
+  Successfully built RubyGem
+  Name: puma
+  Version: 8.0.2
+  File: change.gem
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+Resolving dependencies...
+Using puma 8.0.2 (was 8.1.1) from source at `/tmp/commitkin-gem-20261213-1-e56cm7/gems/puma-8.0.2` and installing its executables
+Bundle complete! 10 Gemfile dependencies, 10 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008","dependencies":"46817617537e1158452605d945319bfc421a20e2a344c64efbe8a89a44b46241","artifact":"ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008"}
+COMMITKIN_TEST_START
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]
+/tmp/commitkin-gem-20261213-1-e56cm7/gems/puma-8.0.2
+ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008
+/usr/local/bin/ruby -Ilib test/basic_test.rb --name /BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/ --seed 1234
+2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+Run options: --name "/BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/" --seed 1234
+
+# Running:
+
+F2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:33 +0000 HTTP parse error, malformed request ("GET /headers" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+E
+
+Finished in 0.027495s, 218.2188 runs/s, 327.3282 assertions/s.
+
+  1) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_false_persistent_true [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  2) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_true_persistent_true [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  3) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_false_persistent_false [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  4) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_true_persistent_false [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  5) Failure:
+BasicUnixSocketTest#test_connection_with_explicit_options_gets_a_response [test/basic_test.rb:359]:
+Expected: 200
+  Actual: 400
+
+  6) Error:
+BasicUnixSocketTest#test_sends_an_empty_host_header:
+JSON::ParserError: unexpected character: 'Puma' at line 1 column 1
+    /usr/local/bundle/gems/json-3.1.0/lib/json/common.rb:297:in 'JSON::Ext::Parser.parse'
+    /usr/local/bundle/gems/json-3.1.0/lib/json/common.rb:297:in 'JSON.parse'
+    test/basic_test.rb:366:in 'BasicUnixSocketTest#test_sends_an_empty_host_header'
+
+6 runs, 9 assertions, 5 failures, 1 errors, 0 skips
+rake aborted!
+Command failed with status (1): [/usr/local/bin/ruby -Ilib test/basic_test.rb --name /BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/ --seed 1234]
+/work/Rakefile:6:in 'block in <top (required)>'
+/usr/local/bundle/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli/exec.rb:61:in 'Kernel.load'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli/exec.rb:61:in 'Bundler::CLI::Exec#kernel_load'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli/exec.rb:24:in 'Bundler::CLI::Exec#run'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli.rb:525:in 'Bundler::CLI#exec'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/command.rb:28:in 'Bundler::Thor::Command#run'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/invocation.rb:127:in 'Bundler::Thor::Invocation#invoke_command'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor.rb:538:in 'Bundler::Thor.dispatch'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli.rb:35:in 'Bundler::CLI.dispatch'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/vendor/thor/lib/thor/base.rb:585:in 'Bundler::Thor::Base::ClassMethods#start'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/cli.rb:29:in 'Bundler::CLI.start'
+/usr/local/bundle/gems/bundler-4.1.2/exe/bundle:28:in 'block in <top (required)>'
+/usr/local/bundle/gems/bundler-4.1.2/lib/bundler/friendly_errors.rb:118:in 'Bundler.with_friendly_errors'
+/usr/local/bundle/gems/bundler-4.1.2/exe/bundle:20:in '<top (required)>'
+/usr/local/bundle/bin/bundle:25:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+Building native extensions. This could take a while...
+Successfully installed puma-8.0.2
+1 gem installed
+Resolving dependencies...
+Using puma 8.0.2 (was 8.1.1) from source at `/tmp/commitkin-gem-20261213-1-7wvthw/gems/puma-8.0.2` and installing its executables
+Bundle complete! 10 Gemfile dependencies, 10 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008","dependencies":"46817617537e1158452605d945319bfc421a20e2a344c64efbe8a89a44b46241","artifact":"ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008"}
+COMMITKIN_TEST_START
+ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]
+/tmp/commitkin-gem-20261213-1-7wvthw/gems/puma-8.0.2
+ba3eb5f0cf4351f929cd07ba0bc0d50f77071cb1b495b4c60f149d7d137db008
+/usr/local/bin/ruby -Ilib test/basic_test.rb --name /BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/ --seed 1234
+2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+Run options: --name "/BasicUnixSocketTest#test_(connection_with_explicit_options_gets_a_response|sends_an_empty_host_header|get_returns_a_response_with_status_200)/" --seed 1234
+
+# Running:
+
+F2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /content-length/100" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+F2026-12-13 14:15:37 +0000 HTTP parse error, malformed request ("GET /headers" - (127.0.0.1)): #<Puma::HttpParserError: Invalid Host header>
+E
+
+Finished in 0.028162s, 213.0500 runs/s, 319.5751 assertions/s.
+
+  1) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_false_persistent_true [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  2) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_true_persistent_true [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  3) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_false_persistent_false [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  4) Failure:
+BasicUnixSocketTest#test_get_returns_a_response_with_status_200_with_nonblock_true_persistent_false [test/support/basic_client_tests/responses.rb:14]:
+Expected: 200
+  Actual: 400
+
+  5) Failure:
+BasicUnixSocketTest#test_connection_with_explicit_options_gets_a_response [test/basic_test.rb:359]:
+Expected: 200
+  Actual: 400
+
+  6) Error:
+BasicUnixSocketTest#test_sends_an_empty_host_header:
+JSON::ParserError: unexpected character: 'Puma' at line 1 column 1
+    /usr/local/bundle/gems/json-3.1.0/lib/json/common.rb:297:in 'JSON::Ext::Parser.parse'
+    /usr/local/bundle/gems/json-3.1.0/lib/json/common.rb:297:in 'JSON.parse'
+    test/basic_test.rb:366:in 'BasicUnixSocketTest#test_sends_an_empty_host_header'
+
+6 runs, 9 assertions, 5 failures, 1 errors, 0 skips
